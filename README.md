@@ -4,6 +4,14 @@
 
 This project uses SQL to study user activity, post engagement, hashtags and follower relationships in a sample social media database. The objective is to answer questions that could help a marketing team understand how users interact with a platform.
 
+## Live Interactive Dashboard
+
+Explore social media engagement, user activity,
+hashtag performance and influencer analysis
+through an interactive dashboard.
+
+[View Live Dashboard](https://gprajyot.github.io/social-media-analytics-sql/dashboard/)
+
 ## Tools and dataset
 
 - MySQL / MySQL Workbench
